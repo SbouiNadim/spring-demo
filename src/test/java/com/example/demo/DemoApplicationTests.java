@@ -9,4 +9,9 @@ class DemoApplicationTests {
     @Test
     void contextLoads() {
     }
+
+    @Test
+    void mainRuns() {
+        DemoApplication.main(new String[] {"--server.port=0"});
+    }
 }
